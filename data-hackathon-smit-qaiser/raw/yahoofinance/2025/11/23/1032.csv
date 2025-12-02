@@ -1,0 +1,2 @@
+Datetime,Open,High,Low,Close,Volume,Dividends,Stock Splits,timestamp,source,symbol,status
+2025-11-21 15:59:00-05:00,299.44000244140625,299.760009765625,299.3999938964844,299.6600036621094,496050,0.0,0.0,2025-11-23T10:32:13.743428,yahoofinance,GOOG,success

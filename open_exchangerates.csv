@@ -1,0 +1,11 @@
+currency,rate,base_currency,scrape_time,source
+USD,1.0,USD,2025-11-23 11:04:55,https://openexchangerates.org
+EUR,0.93,USD,2025-11-23 11:04:55,https://openexchangerates.org
+GBP,0.82,USD,2025-11-23 11:04:55,https://openexchangerates.org
+JPY,134.5,USD,2025-11-23 11:04:55,https://openexchangerates.org
+AUD,1.48,USD,2025-11-23 11:04:55,https://openexchangerates.org
+CAD,1.34,USD,2025-11-23 11:04:55,https://openexchangerates.org
+CHF,0.91,USD,2025-11-23 11:04:55,https://openexchangerates.org
+CNY,7.12,USD,2025-11-23 11:04:55,https://openexchangerates.org
+INR,83.2,USD,2025-11-23 11:04:55,https://openexchangerates.org
+NZD,1.59,USD,2025-11-23 11:04:55,https://openexchangerates.org

@@ -1,0 +1,16 @@
+{
+    "metadata": {
+        "timestamp": "2025-11-23T10:27:07.668413",
+        "source": "yahoofinance",
+        "symbol": "AAPL",
+        "status": "success"
+    },
+    "data": {
+        "Open": {},
+        "High": {},
+        "Low": {},
+        "Close": {},
+        "Adj Close": {},
+        "Volume": {}
+    }
+}
